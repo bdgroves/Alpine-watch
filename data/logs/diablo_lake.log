@@ -29,4 +29,4 @@
   g = transform(Transformer.from_crs("EPSG:4326", f"EPSG:{epsg}", always_xy=True).transform, geom4326)
   LS LC08_L2SP_046026_20221101_02_T1: RasterioIOError: '/vsicurl/https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2022/046/026/LC08_L2SP_046026
   Landsat: 163 scenes on file, 95 with a temperature
-  Diablo Lake done in 14 s
+  Diablo Lake done in 15 s

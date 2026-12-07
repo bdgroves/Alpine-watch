@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_utc": "2026-11-30T20:13:51+00:00",
+  "updated_utc": "2026-12-07T20:45:46+00:00",
   "lakes": 17,
   "sources": [
    "Copernicus Sentinel-2 L2A",
@@ -844,8 +844,8 @@
    "scenes": {
     "s2": 577,
     "s2_clear": 206,
-    "landsat": 151,
-    "landsat_temp": 95
+    "landsat": 152,
+    "landsat_temp": 96
    },
    "first_year": 2017,
    "freezes": false,
@@ -859,8 +859,8 @@
      "ndci": -0.1818
     },
     "temp": {
-     "date": "2026-10-11",
-     "c": 12.89
+     "date": "2026-11-20",
+     "c": 6.25
     }
    },
    "verdict": {
@@ -1042,8 +1042,8 @@
    "scenes": {
     "s2": 377,
     "s2_clear": 194,
-    "landsat": 385,
-    "landsat_temp": 282
+    "landsat": 387,
+    "landsat_temp": 284
    },
    "first_year": 2017,
    "freezes": false,
@@ -1057,8 +1057,8 @@
      "ndci": null
     },
     "temp": {
-     "date": "2026-10-04",
-     "c": 16.13
+     "date": "2026-11-20",
+     "c": 7.32
     }
    },
    "verdict": {
