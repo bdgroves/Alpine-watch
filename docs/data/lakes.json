@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_utc": "2026-12-04T14:32:08+00:00",
+  "updated_utc": "2026-12-08T17:54:56+00:00",
   "source": "Water Quality Portal (USGS, EPA, states) via dataretrieval-python",
   "since": "01-01-2019"
  },
@@ -14,13 +14,13 @@
    "lat": 39.0968,
    "lon": -120.0324,
    "status": "ok",
-   "sample_count": 1361,
-   "last_sample_date": "2026-07-15",
+   "sample_count": 1368,
+   "last_sample_date": "2026-11-02",
    "chlorophyll_latest": null,
    "chlorophyll_date": null,
    "secchi_latest": null,
    "secchi_date": null,
-   "temp_latest": 14.7,
+   "temp_latest": 5.2,
    "phosphorus_latest_mg_l": 0.04,
    "orgs": [
     "21NEV1_WQX",
